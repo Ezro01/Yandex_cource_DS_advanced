@@ -1,0 +1,59 @@
+*_
+*/catboost_info/
+
+# =========================
+# Python / Data Science
+# =========================
+
+# Byte-code / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode / Cursor / IDE
+.vscode/
+.idea/
+.history/
+.cursor/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model artifacts / checkpoints
+*.joblib
+*.pkl
+*.h5
+*.hdf5
+*.ckpt
+checkpoints/
+models/
+
+# Large data files
+data/
+*.csv
+*.tsv
+*.parquet
+*.feather
+
+# CatBoost auto-generated info (already partially covered)
+catboost_info/
+
+# Misc
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+heart_disease_model.joblib
